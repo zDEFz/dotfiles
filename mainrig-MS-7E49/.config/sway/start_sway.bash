@@ -2,8 +2,8 @@
 # Sway launcher — AMD RDNA3 (RX 9070 XT + iGPU), Wayland-native session
 set -euo pipefail
 
-# --- GPU selection (dGPU first, iGPU fallback) ---
-export WLR_DRM_DEVICES=/dev/dri/9070xt_card:/dev/dri/igpu_card
+# --- GPU selection (dGPU primary, w7500 secondary) ---
+export WLR_DRM_DEVICES=/dev/dri/9070xt_card:/dev/dri/w7500_card
 
 # --- XDG base dirs ---
 export XDG_CONFIG_HOME="${XDG_CONFIG_HOME:-$HOME/.config}"
