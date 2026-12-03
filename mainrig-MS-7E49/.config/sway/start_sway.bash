@@ -25,6 +25,7 @@ export PROTON_ENABLE_WAYLAND=1
 export PROTON_FSR4_UPGRADE=1
 export WAYLANDDRV_PRIMARY_MONITOR=DP-1
 PROTON_BATTLEYE_RUNTIME="$HOME/.local/share/Steam/steamapps/common/Proton BattlEye Runtime/"
+export DXVK_FILTER_DEVICE_NAME="AMD Radeon RX 9070 XT"
 
 # --- Mesa ---
 export mesa_glthread=true
