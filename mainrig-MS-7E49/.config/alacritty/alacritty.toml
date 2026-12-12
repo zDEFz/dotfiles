@@ -61,3 +61,8 @@ semantic_escape_chars = ",│`|:\"' ()[]{}<>\t"
 
 # When set to true, selected text is copied to the clipboard.
 save_to_clipboard = false
+
+[[keyboard.bindings]]
+key = "Return"
+mods = "Shift"
+chars = "\u001B\r"
