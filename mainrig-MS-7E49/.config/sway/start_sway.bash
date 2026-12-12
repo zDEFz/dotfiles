@@ -47,6 +47,9 @@ export QT_QPA_PLATFORMTHEME=qt5ct
 export QT_WAYLAND_DISABLE_WINDOWDECORATION=1
 export QT_LOGGING_RULES="qt.qpa.wayland=false"
 export _JAVA_AWT_WM_NONREPARENTING=1
+# gvfs-daemon is masked; stop GIO apps (wofi, Thunar) trying to start it on every launch.
+# Remove this if gvfs-daemon is ever unmasked.
+export GIO_USE_VFS=local
 
 # --- Build performance ---
 _nprocs=$(nproc)
